@@ -1,0 +1,13 @@
+.exempler-spacer {
+  flex: 1 1 auto;
+}   
+span{
+    padding: 10px;
+}
+img{
+   height: 70px;   
+   width: 70px;
+}
+mat-toolbar {
+  display: flex;
+}
